@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#291f2d">
+  <title>GOBBLE! — The Great Dinner Break</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Gobble: The Great Dinner Break">
+    <canvas id="game" width="1280" height="800" tabindex="0" aria-label="Turkey escape game. Enter to start. W and S or arrows to change lanes, Space to jump, Shift to dash, P to pause, M to mute."></canvas>
+    <div id="accessible-status" aria-live="polite">Escape Thanksgiving dinner. Press Enter or click Run for your life.</div>
+  </main>
+  <script type="module" src="play.mjs"></script>
+</body>
+</html>
